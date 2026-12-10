@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KaiFinance — Web PTT Wallet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-group">
+        <span class="brand">KaiFinance</span>
+        <span class="sub-tag">WEB SANDBOX</span>
+      </div>
+      <span id="relay-badge" class="badge sim">MOCK / LOCAL</span>
+    </header>
+
+    <section class="vault-card">
+      <div class="vault-top">
+        <div>
+          <div class="label">VAULT BALANCE</div>
+          <div id="balance-display" class="balance">$1,250.00</div>
+        </div>
+        <div class="quick-actions">
+          <button id="btn-send-10" class="btn btn-accent">Send $10</button>
+          <button id="btn-add-contact" class="btn btn-secondary">+ Contact</button>
+        </div>
+      </div>
+      <div id="active-channel" class="channel-bar">Channel: Select a contact</div>
+    </section>
+
+    <main class="grid-main">
+      <section class="panel">
+        <div class="panel-header">
+          <span>CONTACTS (READ/WRITE MOCK)</span>
+          <button id="btn-reset-demo" class="link-btn">Reset</button>
+        </div>
+        <ul id="contact-list" class="contact-list"></ul>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <span>ACTIVITY &amp; VOICE LOG</span>
+          <button id="btn-sim-rx" class="link-btn">Simulate Incoming PTT</button>
+        </div>
+        <div id="activity-log" class="activity-log"></div>
+      </section>
+    </main>
+
+    <section id="ptt-console" class="ptt-console idle">
+      <div class="ptt-meta">
+        <span id="ptt-status">HOLD PTT BUTTON OR [SPACE] TO TRANSMIT</span>
+        <span id="ptt-timer">00:00</span>
+      </div>
+      <button id="ptt-btn" class="ptt-button" type="button">
+        PUSH TO TALK
+      </button>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
