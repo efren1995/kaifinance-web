@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "name": "KaiFinance PTT",
+  "short_name": "KaiFinance",
+  "subtitle": "Push-to-Talk voice & wallet relay",
+  "description": "Zello-style Push-to-Talk voice channels and instant vault sync for KaiOS.",
+  "launch_path": "/kaifinance-web/index.html",
+  "icons": {
+    "56": "/kaifinance-web/icons/icon-56.png",
+    "112": "/kaifinance-web/icons/icon-112.png"
+  },
+  "developer": {
+    "name": "efren1995",
+    "url": "https://efren1995.github.io/kaifinance-web/"
+  },
+  "type": "web",
+  "permissions": {
+    "audio-capture": {
+      "description": "Record Push-to-Talk voice bursts"
+    },
+    "mobiledata": {},
+    "wifidata": {}
+  },
+  "default_locale": "en-US",
+  "orientation": ["portrait"]
+}
